@@ -3,7 +3,7 @@ const portfolioData = {
     fullName: "Jordi Eizaguerri Gallardo",
     headline: "Profesional en transicion al sector tecnologico con una solida base tecnica en diseño de aplicaciones web y multiplataforma.",
     photoUrl: "assets/images/foto-perfil.jpg",
-    cvUrl: "#",
+    cvUrl: "documentos/CV_Jordi_Eizaguerri_Gallardo.pdf",
     footerText: "Jordi Eizaguerri Gallardo - Portafolio"
   },
   skills: {
@@ -91,7 +91,7 @@ const portfolioData = {
     location: "Mollet del Valles, Barcelona",
     locationMap: "#",
     summary: "Perfil en transicion al sector tecnologico con base en diseño de aplicaciones web y multiplataforma, combinando experiencia internacional y enfoque en desarrollo de software eficiente.",
-    linkedin: "#",
+    linkedin: "https://www.linkedin.com/in/jordi-eizaguerri-gallardo-762a52414/",
     portfolio: "https://github.com/jordieg13"
   }
 };
