@@ -82,6 +82,12 @@ const portfolioData = {
       stack: "HTML, CSS y JavaScript · Google Places API",
       description: "Aplicación que te ayuda a encontrar cafeterias cercanas a tu ubicación.",
       github: "https://github.com/jordieg13/CafeteriasEnTuZona"
+    },
+    {
+      name: "Calendario de adviento",
+      stack: "HTML, CSS, C#, Blazor · Azure",
+      description: "Aplicación que simula un calendario de adviento interactivo, cada dia desbloquea un sobre con un mensaje, imagen y audio sorpresa.",
+      github: "https://github.com/jordieg13/calendario_adviento"
     }
   ],
   contact: {
