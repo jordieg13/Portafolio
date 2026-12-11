@@ -38,19 +38,15 @@ const portfolioData = {
   education: [
     {
       institution: "Universae, Barcelona",
-      period: "09/2024 - En curso",
-      program: "Desarrollo de Aplicaciones Web y Multiplataforma."
+      period: "2024 - 2026",
+      program: "Desarrollo de Aplicaciones Multiplataforma."
     },
     {
-      institution: "Universitat de Girona",
-      period: "2015 - 2018",
-      program: "Diseno y Desarrollo de Videojuegos (cursado hasta 2o ano)."
-    },
-    {
-      institution: "Universitat Politecnica de Barcelona",
-      period: "2014 - 2015",
-      program: "Ingenieria Informatica (cursado 1er ano)."
+      institution: "Universae, Barcelona",
+      period: "2025 - 2026",
+      program: "Desarrollo de Aplicaciones Web."
     }
+    
   ],
   projects: [
     {
